@@ -3,7 +3,7 @@ See the license of each individual library below.
 |        | License |                             Notes                             |
 | :----: | :----: |:-------------------------------------------------------------:|
 | [FFmpeg](https://www.ffmpeg.org) | LGPL v3.0 / GPL v3.0 |                                                               |
-| [FFmpegKit](https://tanersener.github.io/ffmpeg-kit) | LGPL v3.0 |                                                               |
+| [FFmpegKit](https://arthenica.github.io/ffmpeg-kit) | LGPL v3.0 |                                                               |
 | [android lts support](https://source.android.com) | BSD-2-Clause | provides symbols not available in Android API Level 16 and 17 |
 | [chromaprint](https://acoustid.org/chromaprint) | MIT license |                                                               |
 | [cpu_features](https://github.com/google/cpu_features) | Apache License v2.0 |                                   |
