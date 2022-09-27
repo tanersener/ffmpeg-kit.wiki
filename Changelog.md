@@ -7,7 +7,7 @@ All notable changes to this project will be documented in this file.
 - Includes `FFmpeg v4.5-dev-3393`
 - API Changes
   - Implements `uninit()` method to clean up platform specific resources e.g. thread pools before application termination
-- Fixes issues [#311](https://github.com/tanersener/ffmpeg-kit/issues/311) and [#397](https://github.com/tanersener/ffmpeg-kit/issues/397)
+- Fixes issues [#311](https://github.com/arthenica/ffmpeg-kit/issues/311) and [#397](https://github.com/arthenica/ffmpeg-kit/issues/397)
 
 ## [v4.5.1](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.5.1) - 30-12-2021
 - Includes `FFmpeg v4.5-dev-3393`
@@ -28,23 +28,23 @@ All notable changes to this project will be documented in this file.
 - Adds support for `zimg` library (enables `zscale` filter)
 - Enables 10bit pixel formats in `x265`
 - Uses the new versions of `fontconfig`, `freetype`, `fribidi`, `kvazaar`, `libvpx` and `x264`
-- Fixes issues [#28](https://github.com/tanersener/ffmpeg-kit/issues/28), 
-[#152](https://github.com/tanersener/ffmpeg-kit/issues/152), 
-[#167](https://github.com/tanersener/ffmpeg-kit/issues/167), 
-[#171](https://github.com/tanersener/ffmpeg-kit/issues/171), 
-[#174](https://github.com/tanersener/ffmpeg-kit/issues/174), 
-[#187](https://github.com/tanersener/ffmpeg-kit/issues/187), 
-[#192](https://github.com/tanersener/ffmpeg-kit/issues/192), 
-[#196](https://github.com/tanersener/ffmpeg-kit/issues/196), 
-[#197](https://github.com/tanersener/ffmpeg-kit/issues/197),
-[#199](https://github.com/tanersener/ffmpeg-kit/issues/199), 
-[#205](https://github.com/tanersener/ffmpeg-kit/issues/205),
-[#209](https://github.com/tanersener/ffmpeg-kit/issues/209), 
-[#221](https://github.com/tanersener/ffmpeg-kit/issues/221), 
-[#224](https://github.com/tanersener/ffmpeg-kit/issues/224) and 
-[#241](https://github.com/tanersener/ffmpeg-kit/issues/241)
-- `v4.5.1-1` is released on `Android` to address [#292](https://github.com/tanersener/ffmpeg-kit/issues/292) (on `01-01-2022`)
-- `v4.5.1` is patched on `iOS`, `macOS` and `tvOS` to address [#316](https://github.com/tanersener/ffmpeg-kit/issues/316) (on `14-01-2022`)
+- Fixes issues [#28](https://github.com/arthenica/ffmpeg-kit/issues/28),
+[#152](https://github.com/arthenica/ffmpeg-kit/issues/152),
+[#167](https://github.com/arthenica/ffmpeg-kit/issues/167),
+[#171](https://github.com/arthenica/ffmpeg-kit/issues/171),
+[#174](https://github.com/arthenica/ffmpeg-kit/issues/174),
+[#187](https://github.com/arthenica/ffmpeg-kit/issues/187),
+[#192](https://github.com/arthenica/ffmpeg-kit/issues/192),
+[#196](https://github.com/arthenica/ffmpeg-kit/issues/196),
+[#197](https://github.com/arthenica/ffmpeg-kit/issues/197),
+[#199](https://github.com/arthenica/ffmpeg-kit/issues/199),
+[#205](https://github.com/arthenica/ffmpeg-kit/issues/205),
+[#209](https://github.com/arthenica/ffmpeg-kit/issues/209),
+[#221](https://github.com/arthenica/ffmpeg-kit/issues/221),
+[#224](https://github.com/arthenica/ffmpeg-kit/issues/224) and
+[#241](https://github.com/arthenica/ffmpeg-kit/issues/241)
+- `v4.5.1-1` is released on `Android` to address [#292](https://github.com/arthenica/ffmpeg-kit/issues/292) (on `01-01-2022`)
+- `v4.5.1` is patched on `iOS`, `macOS` and `tvOS` to address [#316](https://github.com/arthenica/ffmpeg-kit/issues/316) (on `14-01-2022`)
 
 ## [v4.5](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.5) - 18-09-2021
 - Includes `FFmpeg v4.5-dev-2008`
@@ -54,19 +54,19 @@ All notable changes to this project will be documented in this file.
 - Drops `VideoToolbox` support from LTS releases of `iOS` since updated `VideoToolbox` implementation requires `iOS` SDK 11.0
 - Embeds external library licenses in Android archives (.aar files)
 - Uses the new versions of `dav1d`, `freetype`, `libogg`, `libvpx`, `libwebp`, `libxml2`, `snappy` and `x264`
-- Fixes issues [#11](https://github.com/tanersener/ffmpeg-kit/issues/11), 
-[#12](https://github.com/tanersener/ffmpeg-kit/issues/12), 
-[#14](https://github.com/tanersener/ffmpeg-kit/issues/14), 
-[#23](https://github.com/tanersener/ffmpeg-kit/issues/23), 
-[#33](https://github.com/tanersener/ffmpeg-kit/issues/33), 
-[#35](https://github.com/tanersener/ffmpeg-kit/issues/35), 
-[#39](https://github.com/tanersener/ffmpeg-kit/issues/39), 
-[#72](https://github.com/tanersener/ffmpeg-kit/issues/72), 
-[#85](https://github.com/tanersener/ffmpeg-kit/issues/85), 
-[#93](https://github.com/tanersener/ffmpeg-kit/issues/93), 
-[#129](https://github.com/tanersener/ffmpeg-kit/issues/129), 
-[#139](https://github.com/tanersener/ffmpeg-kit/issues/139) and 
-[#144](https://github.com/tanersener/ffmpeg-kit/issues/144)
+- Fixes issues [#11](https://github.com/arthenica/ffmpeg-kit/issues/11),
+[#12](https://github.com/arthenica/ffmpeg-kit/issues/12),
+[#14](https://github.com/arthenica/ffmpeg-kit/issues/14),
+[#23](https://github.com/arthenica/ffmpeg-kit/issues/23),
+[#33](https://github.com/arthenica/ffmpeg-kit/issues/33),
+[#35](https://github.com/arthenica/ffmpeg-kit/issues/35),
+[#39](https://github.com/arthenica/ffmpeg-kit/issues/39),
+[#72](https://github.com/arthenica/ffmpeg-kit/issues/72),
+[#85](https://github.com/arthenica/ffmpeg-kit/issues/85),
+[#93](https://github.com/arthenica/ffmpeg-kit/issues/93),
+[#129](https://github.com/arthenica/ffmpeg-kit/issues/129),
+[#139](https://github.com/arthenica/ffmpeg-kit/issues/139) and
+[#144](https://github.com/arthenica/ffmpeg-kit/issues/144)
 
 ## [v4.4](https://github.com/tanersener/ffmpeg-kit/releases/tag/v4.4) - 03-03-2021
 - Includes `FFmpeg v4.4-dev-3015`
@@ -85,9 +85,9 @@ All notable changes to this project will be documented in this file.
 - Drops support for `wavpack` external library and adds support for `dav1d`
 - Builds `libass` with `harfbuzz`
 - Uses the new versions of `cpu_features`, `expat`, `fontconfig`, `fribidi`, `libass`, `libjpeg-turbo`, `libsndfile`, `libvpx`, `nettle` and `x264`
-- Fixes `FFmpegKit` issues [#1](https://github.com/tanersener/ffmpeg-kit/issues/1),
-[#2](https://github.com/tanersener/ffmpeg-kit/issues/2) and 
-[#5](https://github.com/tanersener/ffmpeg-kit/issues/5)
+- Fixes `FFmpegKit` issues [#1](https://github.com/arthenica/ffmpeg-kit/issues/1),
+[#2](https://github.com/arthenica/ffmpeg-kit/issues/2) and
+[#5](https://github.com/arthenica/ffmpeg-kit/issues/5)
 - Fixes `MobileFFmpeg` issues [#499](https://github.com/tanersener/mobile-ffmpeg/issues/499),
 [#516](https://github.com/tanersener/mobile-ffmpeg/issues/516),
 [#520](https://github.com/tanersener/mobile-ffmpeg/issues/520),
@@ -95,5 +95,5 @@ All notable changes to this project will be documented in this file.
 [#618](https://github.com/tanersener/mobile-ffmpeg/issues/618),
 [#634](https://github.com/tanersener/mobile-ffmpeg/issues/634),
 [#637](https://github.com/tanersener/mobile-ffmpeg/issues/637),
-[#671](https://github.com/tanersener/mobile-ffmpeg/issues/671) and 
+[#671](https://github.com/tanersener/mobile-ffmpeg/issues/671) and
 [#674](https://github.com/tanersener/mobile-ffmpeg/issues/674)
