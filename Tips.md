@@ -28,7 +28,7 @@ You can overcome this behaviour by registering the fonts under a directory using
 
 #### 4. drawtext Filter on Android
 
-`ffmpeg` requires a valid `fontconfig` configuration to render text while using `drawtext` filter. As described in [#3](https://github.com/tanersener/mobile-ffmpeg/wiki/Tips#3-burning-subtitles-on-android), `Android` does not include a default `fontconfig` configuration. So, if you do not register a font or specify a `fontconfig` configuration under `Android`, then `drawtext` filter will fail with the following error.
+`ffmpeg` requires a valid `fontconfig` configuration to render text while using `drawtext` filter. As described in [#3](https://github.com/tanersener/ffmpeg-kit/wiki/Tips#3-burning-subtitles-on-android), `Android` does not include a default `fontconfig` configuration. So, if you do not register a font or specify a `fontconfig` configuration under `Android`, then `drawtext` filter will fail with the following error.
 
 ```
 Cannot find a valid font for the family Sans
