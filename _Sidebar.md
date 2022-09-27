@@ -58,7 +58,7 @@
      -  [[Optimize for Speed Option|Speed-Optimization]]
      -  [[Troubleshooting]]
      -  [[ASM Support]]
-     - [[Custom Libraries|Building-FFmpeg-Kit-with-Custom-Libraries]]
+     - [[Custom Libraries|Building-FFmpegKit-with-Custom-Libraries]]
      -  [[Android|Building-Android]]
         -  [[Prerequisites|Android-Prerequisites]]
         -  [[android.sh]]
