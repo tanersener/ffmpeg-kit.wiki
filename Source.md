@@ -8,6 +8,8 @@ See [**v4.5**](Source-v4.5) for the source code of `FFmpegKit v4.5` and `v4.5 LT
 
 See [**v4.5.1**](Source-v4.5.1) for the source code of `FFmpegKit v4.5.1` and `v4.5.1 LTS` releases.
 
+See [**v4.5.2**](Source-v4.5.2) for the source code of `FFmpegKit React Native v4.5.2` release.
+
 See [**development**](Source-Development) for the source code used in the `development` branch.
 
 If you want to receive the source code on physical media submit your request to `open-source@arthenica.com` email address.
