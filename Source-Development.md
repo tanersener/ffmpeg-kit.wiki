@@ -1,6 +1,6 @@
 The following table includes the source code links of all libraries included in the `development` branch, which will effectively be the next `FFmpegKit` release.
 
-Build scripts in the [project root directory](https://github.com/tanersener/ffmpeg-kit/tree/development) and under the [scripts](https://github.com/tanersener/ffmpeg-kit/tree/development) folder are used to compile the libraries.
+Build scripts in the [project root directory](https://github.com/tanersener/ffmpeg-kit/tree/development) and under the [scripts](https://github.com/tanersener/ffmpeg-kit/tree/development/scripts) folder are used to compile the libraries.
 
 Note that there are eight `FFmpegKit` packages published with releases. And, each package enables a different set of external libraries.
 See [Packages](https://github.com/tanersener/ffmpeg-kit/wiki/Packages) for the details.
