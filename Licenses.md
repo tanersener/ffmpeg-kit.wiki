@@ -470,6 +470,13 @@ Copyright 1992-1994     Jutta Degener, Carsten Bormann
 `srt` is licensed under the `Mozilla Public License 2.0`.
 
 
+### strip-frameworks.sh
+
+`strip-frameworks.sh` script distributed in `Apple` platform frameworks is licensed under the `Apache License v2.0` with the following copyright notice.
+
+Copyright 2015 Realm Inc.
+
+
 ### tesseract
 
 `tesseract` is licensed under the `Apache License v2.0`.
